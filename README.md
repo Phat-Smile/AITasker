@@ -21,7 +21,7 @@ A specialized freelance marketplace that connects Clients with AI Experts throug
 | **Project** | AITasker — AI Marketplace Platform for AI Automation Services |
 | **Team** | Team 5 |
 | **Lecturer / Supervisor** | Tran Ngoc Nhu Quynh |
-| **Repository** | [github.com/khoabuck/AI-Tasker](https://github.com/khoabuck/AI-Tasker) |
+| **Repository** | [github.com/khoabuck/AI-Tasker](https://github.com/Phat-Smile/AITasker) |
 
 ---
 
